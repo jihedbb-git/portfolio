@@ -1,0 +1,21 @@
+<!-- design.component.html -->
+<section id="design" class="s-wrap">
+  <div class="s-header reveal">
+    <div>
+      <div class="s-eyebrow">04 — Creative</div>
+      <h2 class="s-title">
+        Design &amp;<br />
+        <strong>Visual Work</strong>
+      </h2>
+    </div>
+    <div class="s-count">04</div>
+  </div>
+
+  <div class="marquee-wrap reveal">
+    <div class="marquee-track">
+      <div *ngFor="let img of images" class="dm-card">
+        <img [src]="img.src" [alt]="img.alt" />
+      </div>
+    </div>
+  </div>
+</section>

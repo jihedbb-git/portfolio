@@ -1,0 +1,29 @@
+<section id="projects" class="s-wrap">
+
+  <div class="s-header reveal">
+    <div>
+      <div class="s-eyebrow">03 — Projects</div>
+      <h2 class="s-title">Selected<br><strong>Work</strong></h2>
+    </div>
+    <div class="s-count">03</div>
+  </div>
+
+  <div class="pr-list reveal">
+
+    <div class="pr-row" *ngFor="let project of projects">
+      <div class="pr-num">{{ project.num }}</div>
+      <div>
+        <div class="pr-title">{{ project.title }}</div>
+        <div class="pr-desc">{{ project.desc }}</div>
+        <div class="pr-stack">
+          <span class="pr-tag" *ngFor="let tag of project.stack">{{ tag }}</span>
+        </div>
+      </div>
+      <div class="pr-types">
+        <span class="pr-tag" *ngFor="let type of project.types">{{ type }}</span>
+      </div>
+      <div class="pr-arrow">↗</div>
+    </div>
+
+  </div>
+</section>

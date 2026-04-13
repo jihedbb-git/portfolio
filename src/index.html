@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Portfolio</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,200;0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ضع هذا داخل <head> في index.html -->
+<style>
+  html, body, * {
+    cursor: url('assets/cursor/Cursors%20%26%20Preview/Cursors/pointer.cur'), default !important;
+  }
+  button, [role="button"], .clickable, .btn,
+  input[type="submit"], input[type="button"], input[type="reset"],
+  select, summary, [onclick] {
+    cursor: url('assets/cursor/Cursors%20%26%20Preview/Cursors/hand.cur'), pointer !important;
+  }
+  input[type="text"], input[type="email"], input[type="password"],
+  input[type="search"], input[type="url"], textarea, [contenteditable="true"] {
+    cursor: url('assets/cursor/Cursors%20%26%20Preview/Cursors/pin.cur'), text !important;
+  }
+  a[target="_blank"], .link {
+    cursor: url('assets/cursor/Cursors%20%26%20Preview/Cursors/link.cur'), pointer !important;
+  }
+  [disabled], .disabled {
+    cursor: url('assets/cursor/Cursors%20%26%20Preview/Cursors/unavailable.cur'), not-allowed !important;
+  }
+  .move, [draggable="true"] {
+    cursor: url('assets/cursor/Cursors%20%26%20Preview/Cursors/move.cur'), move !important;
+  }
+</style>
+  <app-root></app-root>
+</body>
+</html>

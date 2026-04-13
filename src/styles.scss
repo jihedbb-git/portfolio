@@ -1,0 +1,152 @@
+/* =====================================================
+   DESIGN TOKENS — CSS VARIABLES
+   ===================================================== */
+:root {
+  --g0: #08080b;
+  --g1: #0e0e12;
+  --g2: #151518;
+  --g3: #1d1d22;
+  --g4: #272730;
+  --g5: #363640;
+  --g6: #505060;
+  --g7: #747488;
+  --g8: #a4a4b8;
+  --g9: #d0d0e0;
+  --white: #ededf6;
+
+  --accent:   #4ade80;
+  --accent-g: rgba(74, 222, 128, 0.16);
+  --indigo:   #818cf8;
+  --indigo-g: rgba(129, 140, 248, 0.12);
+  --amber:    #fbbf24;
+  --amber-g:  rgba(251, 191, 36, 0.10);
+
+  --line:  rgba(255, 255, 255, 0.05);
+  --line2: rgba(255, 255, 255, 0.09);
+
+  --fd: 'Playfair Display', Georgia, serif;
+  --fm: 'DM Mono', 'Courier New', monospace;
+  --fb: 'DM Sans', system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:   cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* =====================================================
+   RESET & BASE
+   ===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar { display: none; }
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto !important;
+}
+
+body {
+  background: var(--g0);
+  font-family: var(--fb);
+  color: var(--g8);
+  overflow-y: auto !important;
+  scrollbar-width: none;
+  position: relative;
+  min-height: 100vh;
+}
+
+body::-webkit-scrollbar { display: none; }
+
+/* =====================================================
+   FILM GRAIN
+   ===================================================== */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9900;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+  opacity: 0.55;
+  mix-blend-mode: overlay;
+}
+
+/* =====================================================
+   CUSTOM CURSORS — moved to index.html as inline <style>
+   to avoid Angular bundler trying to resolve .cur files
+   ===================================================== */
+
+/* =====================================================
+   REVEAL ANIMATION
+   ===================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 1s ease, transform 1s var(--ease-out-expo);
+}
+
+.reveal.on { opacity: 1; transform: none; }
+.reveal-d1 { transition-delay: 0.13s; }
+.reveal-d2 { transition-delay: 0.26s; }
+
+/* =====================================================
+   NO-SCROLL LOCK
+   ===================================================== */
+body.no-scroll {
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+/* =====================================================
+   CANVAS
+   ===================================================== */
+canvas {
+  display: block;
+  object-fit: cover;
+}
+
+/* =====================================================
+   COMPONENTS STYLES
+   ===================================================== */
+
+/* Section One - لا يتأثر بالـ sticky */
+app-section-one,
+app-section-two {
+  display: block;
+  position: relative;
+  z-index: 5;
+}
+
+/* Laptop Stage - يظهر بشكل طبيعي */
+app-laptop-stage {
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+/* السماح بالتمرير العادي */
+html, body {
+  overflow-x: hidden;
+  overflow-y: auto !important;
+}
+
+body {
+  overflow-y: auto !important;
+  position: relative;
+}
+
+/* إزالة أي قيود على التمرير */
+.no-scroll {
+  overflow: auto !important;
+}

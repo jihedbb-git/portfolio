@@ -1,0 +1,23 @@
+<!-- testimonials.html -->
+<section id="testimonials" class="s-wrap">
+  <div class="s-header reveal">
+    <div>
+      <div class="s-eyebrow">05 — Testimonials</div>
+      <h2 class="s-title">
+        What People<br />
+        <strong>Say</strong>
+      </h2>
+    </div>
+    <div class="s-count">05</div>
+  </div>
+
+  <div class="testi-grid reveal">
+    <div *ngFor="let t of testimonials; let i = index" class="testi-card" [style.transitionDelay]="(i * 0.1) + 's'">
+      <div class="testi-q">"</div>
+      <p class="testi-text">{{ t.text }}</p>
+      <div class="testi-rule"></div>
+      <div class="testi-name">{{ t.name }}</div>
+      <div class="testi-role">{{ t.role }}</div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+<nav #nav id="nav">
+  <a href="#hero" class="logo" (click)="smoothScroll($event, 'hero')">Jihed<sup>dev</sup></a>
+
+  <ul class="nav-links">
+    <li><a href="#about" (click)="smoothScroll($event, 'about')">About</a></li>
+    <li><a href="#skills" (click)="smoothScroll($event, 'skills')">Skills</a></li>
+    <li><a href="#projects" (click)="smoothScroll($event, 'projects')">Projects</a></li>
+    <li><a href="#design" (click)="smoothScroll($event, 'design')">Design</a></li>
+    <li><a href="#testimonials" (click)="smoothScroll($event, 'testimonials')">Testimonials</a></li>
+    <li><a href="#contact" (click)="smoothScroll($event, 'contact')">Contact</a></li>
+  </ul>
+
+  <a href="#contact" class="nav-cta" (click)="smoothScroll($event, 'contact')">
+    <span>Hire Me</span>
+  </a>
+</nav>

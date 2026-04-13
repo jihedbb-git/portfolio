@@ -1,0 +1,32 @@
+<section id="skills" class="s-wrap">
+
+  <div class="s-header reveal">
+    <div>
+      <div class="s-eyebrow">02 — Skills</div>
+      <h2 class="s-title">Tools &<br><strong>Technologies</strong></h2>
+    </div>
+    <div class="s-count">02</div>
+  </div>
+
+  <div class="skills-modern-container reveal" id="skillsModernContainer">
+
+    <div class="skill-category-group" *ngFor="let group of skillsData">
+      <div class="category-head">{{ group.category }}</div>
+
+      <div class="skill-item" *ngFor="let skill of group.skills">
+        <div class="skill-meta">
+          <span class="skill-name">{{ skill.name }}</span>
+          <span class="skill-percent">{{ skill.percent }}%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill"
+               [ngClass]="'tier-' + skill.tier"
+               [attr.data-percent]="skill.percent"
+               style="width: 0%">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

@@ -1,0 +1,130 @@
+// footer.scss
+
+// تعريف المتغيرات محلياً (في حال عدم وجودها في ملف عام)
+$g0: #08080b !default;
+$g1: #0e0e12 !default;
+$g2: #151518 !default;
+$g3: #1d1d22 !default;
+$g4: #272730 !default;
+$g5: #363640 !default;
+$g6: #505060 !default;
+$g7: #747488 !default;
+$g8: #a4a4b8 !default;
+$g9: #d0d0e0 !default;
+$white: #ededf6 !default;
+$accent: #4ade80 !default;
+$accent-g: rgba(74, 222, 128, .16) !default;
+$line: rgba(255, 255, 255, .05) !default;
+$fm: 'DM Mono', 'Courier New', monospace !default;
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1) !default;
+
+footer {
+  padding: 30px 72px;
+  border-top: 1px solid $line;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 4;
+  background: $g0;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  p {
+    font-family: $fm;
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    color: $g5;
+    margin: 0;
+  }
+
+  .foot-accent {
+    color: $accent;
+    transition: color 0.3s ease;
+    
+    &:hover {
+      color: lighten($accent, 10%);
+    }
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-link {
+    font-family: $fm;
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $g5;
+    text-decoration: none;
+    transition: all 0.3s $ease-out-expo;
+    position: relative;
+    padding-bottom: 2px;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background: $accent;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s $ease-out-expo;
+    }
+
+    &:hover {
+      color: $white;
+      
+      &::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+    }
+  }
+
+  // تحسينات للشاشات المتوسطة
+  @media (max-width: 960px) {
+    padding: 24px 32px;
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+
+    .footer-links {
+      justify-content: center;
+    }
+  }
+
+  // تحسينات للشاشات الصغيرة جداً
+  @media (max-width: 480px) {
+    padding: 20px 16px;
+
+    p {
+      font-size: 0.52rem;
+      letter-spacing: 0.1em;
+    }
+
+    .footer-link {
+      font-size: 0.52rem;
+    }
+  }
+}
+
+// إضافة تأثير ظهور للفوتر
+@keyframes footerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  animation: footerFadeIn 0.8s $ease-out-expo forwards;
+}

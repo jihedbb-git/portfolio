@@ -1,0 +1,210 @@
+<section class="section-three">
+  <div class="stage" id="stage" #stage>
+
+    <div class="stage-bg"></div>
+    <div class="stage-dots"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+
+    <div class="scene" id="scene" #scene>
+      <div class="laptop">
+        <!-- Lid -->
+        <div class="lid-pivot" id="lid" #lid>
+          <div class="lid-body">
+            <div class="lid-edge-top"></div>
+            <div class="lid-logo">JB</div>
+            <div class="bezel">
+              <div class="cam"></div>
+              <div class="screen">
+                <div class="scr-scanlines"></div>
+                <div class="scr-vign"></div>
+                <div class="scr-glow" id="scr-glow" #scrGlow></div>
+                <div class="sleep-state" id="sleep-state" #sleepState>
+                  <div class="sleep-led"></div>
+                  <div class="sleep-label">standby</div>
+                </div>
+                <div class="mini-state" id="mini-state" #miniState>
+                  <span class="md">jihed&#64;dev:~$ </span>whoami<br>
+                  <span class="mb">full-stack dev &amp; ui/ux designer</span><br>
+                  <span class="md">jihed&#64;dev:~$ </span>ls projects/<br>
+                  <span class="md">traffic-mgmt/&nbsp; gallery-app/&nbsp; gabes-tatanafes/&nbsp; design/</span><br>
+                  <span class="md">jihed&#64;dev:~$ </span>git log --oneline -3<br>
+                  <span class="md">a3f1c2b</span>&nbsp;feat: gabes-tatanafes app<br>
+                  <span class="md">9d02e1a</span>&nbsp;fix: telegram api endpoint<br>
+                  <span class="md">jihed&#64;dev:~$ </span>npm run dev<br>
+                  <span class="my">▶ compiling…</span><br>
+                  <span style="color:#4ade80;">✓ ready on localhost:3000</span><br>
+                  <span class="md">jihed&#64;dev:~$ </span><span class="cur-blink"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hinge-row">
+          <div class="hinge-unit"></div>
+          <div class="hinge-bar"></div>
+          <div class="hinge-unit"></div>
+        </div>
+
+        <div class="base">
+          <div class="base-inner">
+            <div class="ports-l">
+              <div class="port port-thin"></div>
+              <div class="port port-usb"></div>
+              <div class="port port-round"></div>
+            </div>
+            <div class="ports-r">
+              <div class="port port-usb"></div>
+              <div class="port port-thin"></div>
+            </div>
+            <div class="kbd">
+              <div class="krow" style="margin-bottom:4px">
+                <div class="k kfn" style="width:27px"><span class="kl">esc</span></div>
+                <div style="width:6px"></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F1</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F2</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F3</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F4</span></div>
+                <div style="width:4px"></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F5</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F6</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F7</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F8</span></div>
+                <div style="width:4px"></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F9</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F10</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F11</span></div>
+                <div class="k kfn" style="width:22px"><span class="kl">F12</span></div>
+                <div style="width:3px"></div>
+                <div class="k kfn" style="width:22px"><span class="kl">del</span></div>
+              </div>
+              <div class="krow">
+                <div class="k" style="width:25px"><span class="kl">`</span></div>
+                <div class="k" style="width:25px"><span class="kl">1</span></div>
+                <div class="k" style="width:25px"><span class="kl">2</span></div>
+                <div class="k" style="width:25px"><span class="kl">3</span></div>
+                <div class="k" style="width:25px"><span class="kl">4</span></div>
+                <div class="k" style="width:25px"><span class="kl">5</span></div>
+                <div class="k" style="width:25px"><span class="kl">6</span></div>
+                <div class="k" style="width:25px"><span class="kl">7</span></div>
+                <div class="k" style="width:25px"><span class="kl">8</span></div>
+                <div class="k" style="width:25px"><span class="kl">9</span></div>
+                <div class="k" style="width:25px"><span class="kl">0</span></div>
+                <div class="k" style="width:25px"><span class="kl">-</span></div>
+                <div class="k" style="width:25px"><span class="kl">=</span></div>
+                <div class="k" style="width:42px"><span class="kl">bksp</span></div>
+              </div>
+              <div class="krow">
+                <div class="k" style="width:38px"><span class="kl">tab</span></div>
+                <div class="k" style="width:25px"><span class="kl">Q</span></div>
+                <div class="k" style="width:25px"><span class="kl">W</span></div>
+                <div class="k" style="width:25px"><span class="kl">E</span></div>
+                <div class="k" style="width:25px"><span class="kl">R</span></div>
+                <div class="k" style="width:25px"><span class="kl">T</span></div>
+                <div class="k" style="width:25px"><span class="kl">Y</span></div>
+                <div class="k" style="width:25px"><span class="kl">U</span></div>
+                <div class="k" style="width:25px"><span class="kl">I</span></div>
+                <div class="k" style="width:25px"><span class="kl">O</span></div>
+                <div class="k" style="width:25px"><span class="kl">P</span></div>
+                <div class="k" style="width:25px"><span class="kl">[</span></div>
+                <div class="k" style="width:25px"><span class="kl">]</span></div>
+                <div class="k" style="width:31px"><span class="kl">\\</span></div>
+              </div>
+              <div class="krow" style="align-items:center">
+                <div class="k" style="width:43px"><span class="kl">caps</span></div>
+                <div class="k" style="width:25px"><span class="kl">A</span></div>
+                <div class="k" style="width:25px"><span class="kl">S</span></div>
+                <div class="k" style="width:25px"><span class="kl">D</span></div>
+                <div class="k" style="width:25px"><span class="kl">F</span></div>
+                <div class="k" style="width:25px"><span class="kl">G</span></div>
+                <div style="width:11px;display:flex;align-items:center;justify-content:center">
+                  <div class="tp"></div>
+                </div>
+                <div class="k" style="width:25px"><span class="kl">H</span></div>
+                <div class="k" style="width:25px"><span class="kl">J</span></div>
+                <div class="k" style="width:25px"><span class="kl">K</span></div>
+                <div class="k" style="width:25px"><span class="kl">L</span></div>
+                <div class="k" style="width:25px"><span class="kl">;</span></div>
+                <div class="k" style="width:25px"><span class="kl">'</span></div>
+                <div class="k" style="width:43px"><span class="kl">enter</span></div>
+              </div>
+              <div class="krow">
+                <div class="k" style="width:55px"><span class="kl">shift</span></div>
+                <div class="k" style="width:25px"><span class="kl">Z</span></div>
+                <div class="k" style="width:25px"><span class="kl">X</span></div>
+                <div class="k" style="width:25px"><span class="kl">C</span></div>
+                <div class="k" style="width:25px"><span class="kl">V</span></div>
+                <div class="k" style="width:25px"><span class="kl">B</span></div>
+                <div class="k" style="width:25px"><span class="kl">N</span></div>
+                <div class="k" style="width:25px"><span class="kl">M</span></div>
+                <div class="k" style="width:25px"><span class="kl">,</span></div>
+                <div class="k" style="width:25px"><span class="kl">.</span></div>
+                <div class="k" style="width:25px"><span class="kl">/</span></div>
+                <div class="k" style="width:55px"><span class="kl">shift</span></div>
+              </div>
+              <div class="krow" style="align-items:center">
+                <div class="k" style="width:34px"><span class="kl">fn</span></div>
+                <div class="k" style="width:30px"><span class="kl">ctrl</span></div>
+                <div class="k" style="width:25px"><span class="kl">alt</span></div>
+                <div class="k" style="width:38px;border-radius:3px 1px 1px 3px"><span class="kl" style="color:#240606">◁</span></div>
+                <div class="k" style="width:25px"><span class="kl" style="color:#240606">▽</span></div>
+                <div class="k" style="width:38px;border-radius:1px 3px 3px 1px"><span class="kl" style="color:#240606">▷</span></div>
+                <div class="k" style="flex:1;min-width:55px"></div>
+                <div class="k" style="width:25px"><span class="kl">alt</span></div>
+                <div class="k" style="width:23px"><span class="kl">▲</span></div>
+                <div style="display:flex;flex-direction:column;gap:2.5px">
+                  <div class="k" style="width:23px;height:7px"><span class="kl" style="font-size:3.5px">▲</span></div>
+                  <div class="k" style="width:23px;height:7px"><span class="kl" style="font-size:3.5px">▼</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="tpad-wrap">
+              <div class="tpad-btns">
+                <div class="tpb tpb-l"></div>
+                <div class="tpb tpb-m"></div>
+                <div class="tpb tpb-r"></div>
+              </div>
+              <div class="tpad"></div>
+            </div>
+            <div class="spk spk-l">
+              <div class="sd"></div><div class="sd"></div><div class="sd"></div><div class="sd"></div><div class="sd"></div>
+            </div>
+            <div class="spk spk-r">
+              <div class="sd"></div><div class="sd"></div><div class="sd"></div><div class="sd"></div><div class="sd"></div>
+            </div>
+          </div>
+          <div class="base-btm"></div>
+          <div class="feet">
+            <div class="foot"></div><div class="foot"></div><div class="foot"></div><div class="foot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ground-shadow"></div>
+
+    <div class="hint" id="hint" #hint>
+      <span>scroll to open</span>
+      <div class="hint-chevron"></div>
+    </div>
+
+    <div class="overlay" id="overlay" #overlay>
+      <div class="ov-bg"></div>
+      <div class="ov-scanlines"></div>
+      <div class="ov-vignette"></div>
+      <div class="progress-bar" id="pb" #pb></div>
+
+      <app-navbar></app-navbar>
+      <app-hero></app-hero>
+      <app-about></app-about>
+      <app-skills></app-skills>
+      <app-projects></app-projects>
+      <app-design></app-design>
+      <app-testimonials></app-testimonials>
+      <app-contact></app-contact>
+      <app-footer></app-footer>
+    </div>
+
+  </div>
+</section>

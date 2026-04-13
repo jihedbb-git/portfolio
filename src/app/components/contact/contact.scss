@@ -1,0 +1,167 @@
+#contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 120px 72px;
+  background: var(--g0);
+  position: relative;
+  z-index: 4;
+}
+
+.s-eyebrow {
+  font-family: var(--fm);
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+
+.contact-title {
+  font-family: var(--fd);
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.05;
+  color: var(--g9);
+  margin-bottom: 32px;
+
+  strong {
+    font-weight: 900;
+    font-style: normal;
+    color: var(--white);
+    display: block;
+  }
+}
+
+.contact-desc {
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--g6);
+  line-height: 1.95;
+  margin-bottom: 44px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  font-family: var(--fm);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 16px 32px;
+  transition: all 0.3s;
+}
+
+.btn-solid {
+  background: var(--accent);
+  color: var(--g0);
+
+  &:hover { opacity: 0.85; }
+}
+
+/* Contact right links */
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 30px;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  transition: all 0.35s;
+  background: var(--g1);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background: var(--accent);
+    transition: width 0.35s var(--ease-out-expo);
+  }
+
+  &:hover {
+    border-color: var(--accent);
+    background: var(--g2);
+    transform: translateX(10px);
+
+    &::before { width: 2px; }
+
+    .cl-arrow {
+      color: var(--accent);
+      transform: translate(4px, -4px);
+    }
+  }
+}
+
+.cl-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.cl-label {
+  font-family: var(--fm);
+  font-size: 0.57rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--g5);
+  margin-bottom: 7px;
+}
+
+.cl-val {
+  font-family: var(--fd);
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--g8);
+}
+
+.cl-arrow {
+  font-size: 1.2rem;
+  color: var(--g5);
+  transition: all 0.35s;
+  flex-shrink: 0;
+}
+
+/* Online badge */
+.online-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--fm);
+  font-size: 0.6rem;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.online-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: blinkDot 2s infinite;
+}
+
+@keyframes blinkDot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  #contact {
+    grid-template-columns: 1fr;
+    padding: 80px 24px;
+  }
+}
