@@ -98,7 +98,6 @@ export class LaptopStageComponent implements AfterViewInit, OnDestroy {
   private closeLaptop(): void {
     if (!this.isOpen && !this.isClosing) return;
     
-    console.log('Closing laptop gradually...');
     this.isClosing = true;
     
     // نجعل target يقل تدريجياً
@@ -229,8 +228,6 @@ export class LaptopStageComponent implements AfterViewInit, OnDestroy {
 
   private init(): void {
     if (!this.lidEl || !this.sceneEl || !this.overlayEl) return;
-
-    console.log('LaptopStage initializing...');
 
     // ========== الحالة الابتدائية ==========
     this.s(this.lidEl, 'transform', 'rotateX(-170deg)');

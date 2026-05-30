@@ -190,7 +190,9 @@ export class HeroComponent implements AfterViewInit, OnDestroy {
     if (!this.isBrowser || !this.terminalBody) return;
     
     // تنظيف الـ terminal الحالي
-    this.terminalBody.nativeElement.innerHTML = '';
+    while (this.terminalBody.nativeElement.firstChild) {
+      this.terminalBody.nativeElement.removeChild(this.terminalBody.nativeElement.firstChild);
+    }
     
     // إعادة تعيين المتغيرات
     this.timeouts.forEach(id => clearTimeout(id));
