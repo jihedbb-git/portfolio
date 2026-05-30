@@ -389,7 +389,6 @@ export class SectionOneComponent implements AfterViewInit, OnDestroy {
     const imageContainer = document.getElementById('s1img') as HTMLElement;
     
     if (!section || !canvas || !imageContainer) {
-      console.warn('Reveal elements not found');
       return;
     }
     
@@ -521,15 +520,11 @@ export class SectionOneComponent implements AfterViewInit, OnDestroy {
     resizeCanvas();
     
     frontImage.onload = () => {
-      console.log('Front image loaded successfully');
       animateReveal();
     };
     
     if (frontImage.complete) {
-      console.log('Front image already loaded');
       animateReveal();
-    } else {
-      console.log('Loading front image...');
     }
     
     // تنظيف عند تدمير المكون
